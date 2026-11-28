@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bonjour, je suis Johanna 👋
 
-<!--
-**johanna-tech/johanna-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Passionnée de **science des données** et d'**intelligence artificielle**
 
-Here are some ideas to get you started:
+🔍 J'aime appliquer l'apprentissage automatique à des problèmes concrets : **NLP**, **cybersécurité** et **signaux humains**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Projets phares
+
+| Projet | Description | Technologies |
+|---|---|---|
+| 🕵️ [Détection de faux avis](https://github.com/johanna-tech/detection-faux-avis) | Classification de 21 000 avis Amazon (authentiques / trompeurs) : **78,8 % d'accuracy** | NLP, NLTK, scikit-learn, TensorFlow |
+| 🛡️ [Détection d'intrusions réseau](https://github.com/johanna-tech/detection-intrusions-reseau) | IDS sur 25 000 flux réseau, test de robustesse sur données générées par GAN | scikit-learn, SMOTE |
+| 🧠 [Prédiction de la spontanéité](https://github.com/johanna-tech/prediction-spontaneite-multimodale) | Régression sur 34 signaux physiologiques, oculaires et faciaux | ACP, MLP, scikit-learn |
+
+## 🛠️ Compétences
+
+- **Langages** : Python
+- **Machine learning** : scikit-learn, TensorFlow / Keras, imbalanced-learn
+- **NLP** : NLTK, tokenisation, embeddings (GloVe), lemmatisation
+- **Données** : pandas, NumPy, Matplotlib, Seaborn
+- **Outils** : Jupyter, Google Colab, Git / GitHub
